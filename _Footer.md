@@ -4,4 +4,4 @@
 - Elena Molina
 - Felipe Trinidad
 
-## Evolución y Gestión de la configuración - Universidad de Sevilla
+## Evolución y Gestión de la Configuración - Universidad de Sevilla
